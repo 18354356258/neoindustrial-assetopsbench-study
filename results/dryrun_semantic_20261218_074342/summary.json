@@ -1,0 +1,33 @@
+{
+  "run_id": "dryrun_semantic_20261218_074342",
+  "mode": "semantic",
+  "agent": "http",
+  "agent_url": "http://127.0.0.1:8088",
+  "judge": "offline",
+  "judge_model": "offline-heuristic",
+  "judge_repeats": 0,
+  "runs": 1,
+  "scenarios": 20,
+  "calls": 20,
+  "started": "2026-12-18T07:43:42+08:00",
+  "ended": "2026-12-18T08:50:28+08:00",
+  "overall": {
+    "pass1": 0.35,
+    "task_completion": 0.95,
+    "data_retrieval": 0.35,
+    "result_verification": 0.95,
+    "avg_ms": 200295,
+    "errors": 0
+  },
+  "by_type": {
+    "IoT": {
+      "n": 20,
+      "pass1": 0.35,
+      "task_completion": 0.95,
+      "data_retrieval": 0.35,
+      "result_verification": 0.95,
+      "avg_ms": 200295
+    }
+  },
+  "disclaimer": "DRY-RUN：agent=mock/judge=offline，仅供管线验证，禁止对外引用"
+}

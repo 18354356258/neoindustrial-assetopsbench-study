@@ -1,0 +1,29 @@
+{
+  "run": "dryrun_semantic_20261218_095728",
+  "judge_model": "Qwen/Qwen3.8-Max",
+  "judge_prompt": "官方 result_evaluation_prompt.py（6 布尔全真口径）",
+  "repeats": 1,
+  "calls": 2,
+  "note": "非官方判官口径：模型≠llama-4-maverick / 非 watsonx；不得与公开榜直接比较",
+  "elapsed_sec": 149.1,
+  "overall": {
+    "n": 2,
+    "correct": 0.0,
+    "task_completion": 0.0,
+    "data_retrieval_accuracy": 0.0,
+    "generalized_result_verification": 0.0,
+    "agent_sequence_correct": 0.5,
+    "clarity_and_justification": 0.5,
+    "hallucinations": 0.0,
+    "judge_errors": 0
+  },
+  "by_type": {
+    "FMSR": {
+      "n": 2,
+      "correct": 0.0,
+      "task_completion": 0.0,
+      "data_retrieval_accuracy": 0.0,
+      "generalized_result_verification": 0.0
+    }
+  }
+}

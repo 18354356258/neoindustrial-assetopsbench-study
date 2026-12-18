@@ -1,0 +1,28 @@
+{
+  "run": "dryrun_semantic_20261218_095728",
+  "judge_model": "Qwen/Qwen3.8-Max",
+  "judge_prompt": "官方 result_evaluation_prompt.py（6 布尔全真口径）",
+  "repeats": 1,
+  "calls": 20,
+  "note": "非官方判官口径；main = 全题分母（error/空答计错）；retry 已并回 2 条",
+  "overall": {
+    "n": 20,
+    "correct": 0.2,
+    "judge_errors": 0,
+    "task_completion": 0.2,
+    "data_retrieval_accuracy": 0.35,
+    "generalized_result_verification": 0.2,
+    "agent_sequence_correct": 0.8,
+    "clarity_and_justification": 0.55,
+    "hallucinations": 0.05
+  },
+  "by_type": {
+    "FMSR": {
+      "n": 20,
+      "correct": 0.2,
+      "task_completion": 0.2,
+      "data_retrieval_accuracy": 0.35,
+      "generalized_result_verification": 0.2
+    }
+  }
+}

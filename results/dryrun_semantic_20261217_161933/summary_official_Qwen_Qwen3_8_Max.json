@@ -1,0 +1,29 @@
+{
+  "run": "dryrun_semantic_20261217_161933",
+  "judge_model": "Qwen/Qwen3.8-Max",
+  "judge_prompt": "官方 result_evaluation_prompt.py（6 布尔全真口径）",
+  "repeats": 1,
+  "calls": 20,
+  "note": "非官方判官口径：模型≠llama-4-maverick / 非 watsonx；不得与公开榜直接比较",
+  "elapsed_sec": 371.7,
+  "overall": {
+    "n": 20,
+    "correct": 0.2,
+    "task_completion": 0.25,
+    "data_retrieval_accuracy": 0.35,
+    "generalized_result_verification": 0.25,
+    "agent_sequence_correct": 0.65,
+    "clarity_and_justification": 0.9,
+    "hallucinations": 0.1,
+    "judge_errors": 0
+  },
+  "by_type": {
+    "IoT": {
+      "n": 20,
+      "correct": 0.2,
+      "task_completion": 0.25,
+      "data_retrieval_accuracy": 0.35,
+      "generalized_result_verification": 0.25
+    }
+  }
+}

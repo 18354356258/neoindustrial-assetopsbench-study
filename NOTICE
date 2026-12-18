@@ -1,0 +1,28 @@
+NOTICE
+======
+
+This repository is the reproducibility package of a paired controlled study on
+IBM AssetOpsBench (https://github.com/IBM/AssetOpsBench), run by the NeoIndustrial team.
+
+Scope of the license
+--------------------
+Apache-2.0 applies to the glue code, scripts and derived evaluation artifacts in THIS
+repository (bridge / adapter / runner / judge wrapper / seed / charts / verify).
+The NeoIndustrial platform itself is NOT included and remains proprietary/closed-source.
+
+Attribution
+-----------
+- Scenario dataset, sample_data and the judge rubric prompt originate from
+  IBM AssetOpsBench (Apache-2.0):
+    dataset: https://huggingface.co/datasets/ibm-research/AssetOpsBench
+    paper:   https://arxiv.org/abs/2506.03828
+  Modifications: scenario subset IoT(20)+FMSR(20) used as-is; sample_data imported
+  into SQLite with derived reference tables (v2) and a raw-tables-only variant (v3).
+- This study is NOT an IBM certification, not an official leaderboard result.
+- The judge model used is a non-official stand-in (Qwen/Qwen3.8-Max) with the
+  official rubric prompt; all judge outputs are included verbatim.
+
+Data privacy
+------------
+No customer data, no credentials. All sensor/work-order/failure data is the public
+synthetic AssetOpsBench sample_data.

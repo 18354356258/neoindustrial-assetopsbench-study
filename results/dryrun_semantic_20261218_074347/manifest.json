@@ -1,0 +1,33 @@
+{
+  "run_id": "dryrun_semantic_20261218_074347",
+  "dataset": {
+    "path": "F:\\WEB\\NeoAOB\\10_数据\\scenarios\\all_utterance.jsonl",
+    "sha256": "1e015de054b6e4f493bbceca2d5ebd7b464c91b7271cb3804679e2d40b56770a",
+    "rows_total": 152,
+    "rows_used": 20,
+    "types": [
+      "FMSR"
+    ]
+  },
+  "agent": {
+    "mode": "http",
+    "arm": "semantic",
+    "url": "http://127.0.0.1:8088",
+    "image_digest": ""
+  },
+  "judge": {
+    "mode": "offline",
+    "model": "llama-4-maverick",
+    "repeats": 5,
+    "temperature": 0.3,
+    "prompt_file": "10_数据\\official\\result_evaluation_prompt.py"
+  },
+  "env": {
+    "python": "3.13.15",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "runner": "F:\\WEB\\NeoAOB\\40_运行器\\aob_runner.py"
+  },
+  "started": "2026-12-18T07:43:47+08:00",
+  "ended": "2026-12-18T09:11:11+08:00",
+  "commands": "C:\\Users\\CXJM164\\AppData\\Local\\Programs\\Python\\Python313\\python.exe 40_运行器\\aob_runner.py --agent http --agent-url http://127.0.0.1:8088 --judge offline --types FMSR --max-per-type 20 --runs 1 --timeout 560 --mode semantic"
+}
